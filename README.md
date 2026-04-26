@@ -2,6 +2,7 @@
 
 ##  Cel Projektu
 Głównym celem projektu jest przeprowadzenie kompleksowej analizy statystycznej oraz budowa modeli uczenia maszynowego w celu automatycznego rozróżniania dwóch odmian ryżu: **Gonen** oraz **Jasmine**. Analiza opiera się na cechach geometrycznych i morfologicznych pojedynczych ziaren pozyskanych drogą cyfrowego przetwarzania obrazu.
+Dane zostały pozyskane z kaggla: https://www.kaggle.com/datasets/seymasa/rice-dataset-gonenjasmine
 
 ##  Metodologia i Przebieg Prac
 
